@@ -4,7 +4,7 @@
 
 | Property | Value |
 |----------|-------|
-| **Binary** | /Users/zara/Development/github.com/zentinelproxy/zentinel/target/release/zentinel |
+| **Binary** | ~/Development/github.com/zentinelproxy/zentinel/target/release/zentinel |
 | **Date** | 2026-01-11T20:41:10+01:00 |
 | **Machine** | Mac16,1 |
 | **CPU** | Apple M4 |
